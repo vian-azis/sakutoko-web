@@ -2,7 +2,7 @@
 
 Halaman resmi pengenalan dan unduhan langsung aplikasi desktop Windows **SakuToko**.
 
-- Website live (GitHub Pages): [https://vian-azis.github.io/sakutoko-web/](https://vian-azis.github.io/sakutoko-web/)
+- Website live: [https://sakutoko.mxteam.dev](https://sakutoko.mxteam.dev)
 - Repository aplikasi utama: [https://github.com/vian-azis/SakuToko](https://github.com/vian-azis/SakuToko)
 
 ## Struktur Berkas

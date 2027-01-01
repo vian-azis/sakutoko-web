@@ -51,10 +51,10 @@ export interface FaqItem {
 
 /* Updated automatically with exact measured bytes & SHA-256 once Windows build finishes */
 export const RELEASE_INFO: ReleaseInfo = {
-  version: '1.0.0',
+  version: '1.0.1',
   releaseDate: '2027',
   repoUrl: 'https://github.com/vian-azis/SakuToko',
-  releasesUrl: 'https://github.com/vian-azis/SakuToko/releases/tag/v1.0.0',
+  releasesUrl: 'https://github.com/vian-azis/SakuToko/releases/tag/v1.0.1',
   checksumHref: './downloads/SHA256SUMS.txt',
   assets: [
     {
@@ -62,9 +62,9 @@ export const RELEASE_INFO: ReleaseInfo = {
       name: 'Installer Windows (Direkomendasikan)',
       fileName: 'SakuToko_Setup_x64.exe',
       href: './downloads/SakuToko_Setup_x64.exe',
-      sizeBytes: 6486055,
+      sizeBytes: 6488375,
       sizeLabel: '6,2 MB',
-      sha256: '302627712ccc7d5cdf90c67102dc6ce9dc6a018a2c2584057599c9f07c8dcc9e',
+      sha256: '83c46d94c602d84d1675c12783fd3af23073f6167cc215eeb63593631928bc07',
       badge: 'Komputer Kasir Tetap',
       summary:
         'Pasang sekali di komputer atau laptop Windows kasir. Shortcut otomatis dibuat di Desktop dan Start Menu.',
@@ -80,9 +80,9 @@ export const RELEASE_INFO: ReleaseInfo = {
       name: 'Mode Portable (Tanpa Install)',
       fileName: 'SakuToko_Portable_x64.zip',
       href: './downloads/SakuToko_Portable_x64.zip',
-      sizeBytes: 5939773,
+      sizeBytes: 5943205,
       sizeLabel: '5,7 MB',
-      sha256: '47bb9f4f7aea264fc894d5cabd12bdf7240120ce419d57e0067b7d3ee7108018',
+      sha256: '4d138ad5312543663bc78e660485d1682f8cee9dc3a857d32a2b5be6c2bccda3',
       badge: 'Flashdisk / Pindah PC',
       summary:
         'Cukup ekstrak ke satu folder atau flashdisk lalu klik dua kali sakutoko.exe. Tidak perlu proses instalasi.',
@@ -305,7 +305,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'mobile-setup',
     question: 'Apakah petugas perlu mengunduh aplikasi di Play Store untuk pakai HP?',
     answer:
-      'Tidak perlu. Pastikan HP dan komputer kasir terhubung ke WiFi toko yang sama, lalu buka menu HP & QR WiFi di komputer dan pindai QR Code memakai kamera HP. Tampilan Kasir HP langsung terbuka di browser HP.',
+      'Tidak perlu. Pastikan HP dan komputer kasir terhubung ke WiFi toko yang sama, lalu buka menu Kasir HP (WiFi) di komputer dan pindai QR Code memakai kamera HP. Tampilan Kasir HP langsung terbuka di browser HP.',
   },
   {
     id: 'hardware',

@@ -22,7 +22,7 @@ import { Lightbox, type LightboxImage } from './components/Lightbox';
 const NAV_LINKS = [
   { href: '#tampilan', label: 'Tampilan' },
   { href: '#kasir-hp', label: 'Kasir HP' },
-  { href: '#fitur', label: 'Kemampuan' },
+  { href: '#fitur', label: 'Fitur' },
   { href: '#unduh', label: 'Unduh' },
   { href: '#panduan', label: 'Tanya Jawab' },
 ];
@@ -275,12 +275,12 @@ export default function App() {
                   <dd className="font-semibold text-[var(--ink)]">Windows 10 / 11 64-bit</dd>
                 </div>
                 <div>
-                  <dt className="text-[var(--ink-muted)]">Ukuran Installer</dt>
+                  <dt className="text-[var(--ink-muted)]">Ukuran File</dt>
                   <dd className="font-semibold text-[var(--ink)]">{primaryAsset.sizeLabel}</dd>
                 </div>
                 <div className="col-span-2 sm:col-span-1">
-                  <dt className="text-[var(--ink-muted)]">Biaya &amp; Lisensi</dt>
-                  <dd className="font-semibold text-[var(--ink)]">Gratis (MIT Open Source)</dd>
+                  <dt className="text-[var(--ink-muted)]">Biaya</dt>
+                  <dd className="font-semibold text-[var(--ink)]">Gratis Selamanya</dd>
                 </div>
               </dl>
             </div>
@@ -327,7 +327,7 @@ export default function App() {
                   }
                 />
                 <figcaption className="px-4 py-2.5 text-xs text-[var(--ink-muted)] border-t border-[var(--border)] bg-[var(--surface)]">
-                  Tangkapan layar asli SakuToko v{RELEASE_INFO.version} dalam mode terang bawaan.
+                  Tampilan SakuToko v{RELEASE_INFO.version} dalam mode terang bawaan.
                 </figcaption>
               </figure>
             </div>
@@ -345,8 +345,8 @@ export default function App() {
                 Kenali setiap layar sebelum Anda memasangnya
               </h2>
               <p className="mt-2.5 text-sm sm:text-base text-[var(--ink-muted)]">
-                Pilih bagian di bawah untuk melihat tangkapan layar asli SakuToko dari meja kasir,
-                ringkasan omzet, katalog barang, hingga laporan keuangan.
+                Pilih bagian di bawah untuk melihat tampilan SakuToko mulai dari layar kasir,
+                ringkasan omzet, daftar barang, sampai laporan keuangan.
               </p>
             </div>
 
@@ -488,7 +488,7 @@ export default function App() {
                       Di Komputer Utama
                     </h3>
                     <ul className="mt-2.5 space-y-2 text-xs sm:text-sm text-[var(--band-muted)]">
-                      <li>Server lokal menyala otomatis saat SakuToko dibuka.</li>
+                      <li>Sambungan WiFi menyala otomatis saat SakuToko dibuka.</li>
                       <li>Atur izin tiap HP: hanya scanner, cek stok, cek stok fisik, atau kasir HP penuh.</li>
                       <li>Terima keranjang kiriman petugas HP secara langsung di layar Kasir.</li>
                     </ul>
@@ -521,7 +521,7 @@ export default function App() {
                         src: './screenshots/ss-mobile-pos.webp',
                         alt: 'Tampilan Kasir HP SakuToko pada layar ponsel menampilkan daftar barang dan keranjang mengambang 3 barang Rp 138.000',
                         title: 'Tampilan Kasir di HP Petugas',
-                        caption: 'Terhubung langsung ke server lokal komputer kasir lewat WiFi toko.',
+                        caption: 'Terhubung langsung ke komputer kasir lewat WiFi toko.',
                         isPortrait: true,
                       })
                     }
@@ -534,7 +534,7 @@ export default function App() {
                       src: './screenshots/ss-mobile-pos.webp',
                       alt: 'Tampilan Kasir HP SakuToko pada layar ponsel menampilkan daftar barang dan keranjang mengambang 3 barang Rp 138.000',
                       title: 'Tampilan Kasir di HP Petugas',
-                      caption: 'Terhubung langsung ke server lokal komputer kasir lewat WiFi toko.',
+                      caption: 'Terhubung langsung ke komputer kasir lewat WiFi toko.',
                       isPortrait: true,
                     })
                   }
@@ -556,8 +556,8 @@ export default function App() {
                 Dirancang untuk pekerjaan toko sehari-hari
               </h2>
               <p className="mt-2.5 text-sm sm:text-base text-[var(--ink-muted)]">
-                Tanpa menu membingungkan dan tanpa istilah teknis rumit. Fokus pada hal yang
-                benar-benar dipakai kasir dan pemilik toko dari buka sampai tutup.
+                Menu tersusun rapi dan fokus pada kerja toko sehari-hari, dari buka kasir
+                sampai tutup buku.
               </p>
             </div>
 
@@ -691,8 +691,7 @@ export default function App() {
                 Unduh SakuToko v{RELEASE_INFO.version}
               </h2>
               <p className="mt-2.5 text-sm sm:text-base text-[var(--ink-muted)]">
-                Berkas installer dan portable di bawah tersimpan langsung di halaman ini dan cocok
-                dengan rilis GitHub resmi. Pilih salah satu sesuai kebiasaan komputer toko Anda.
+                Pilih versi pemasangan atau versi portable di bawah sesuai kebiasaan komputer toko Anda.
               </p>
             </div>
 
@@ -794,13 +793,13 @@ export default function App() {
             <div className="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
               <div className="lg:col-span-7 rounded-xl border border-[var(--accent-border)] bg-[var(--accent-soft)] p-5">
                 <h3 className="text-sm sm:text-base font-extrabold text-[var(--ink)]">
-                  Catatan Windows SmartScreen saat pertama kali membuka installer
+                  Jika muncul peringatan Windows saat pertama kali membuka aplikasi
                 </h3>
                 <p className="mt-1.5 text-sm text-[var(--ink)] leading-relaxed">
-                  Karena rilis komunitas SakuToko belum memakai sertifikat komersial berbayar,
-                  Windows dapat menampilkan layar &ldquo;Windows protected your PC&rdquo;. Setelah
-                  memastikan unduhan berasal dari halaman ini, klik{' '}
-                  <strong>More info</strong> (Informasi selengkapnya) lalu pilih{' '}
+                  Saat pertama kali dibuka, Windows terkadang menampilkan layar biru &ldquo;Windows
+                  protected your PC&rdquo; karena aplikasi gratis ini tidak memakai sertifikat
+                  berbayar. Pastikan Anda mengunduh dari halaman ini, lalu klik{' '}
+                  <strong>More info</strong> (Informasi selengkapnya) dan pilih{' '}
                   <strong>Run anyway</strong> (Tetap jalankan).
                 </p>
               </div>
@@ -811,7 +810,7 @@ export default function App() {
                     Verifikasi Keaslian File (Opsional)
                   </h3>
                   <p className="mt-1 text-xs sm:text-sm text-[var(--ink-muted)]">
-                    Anda dapat mencocokkan kode SHA-256 berkas unduhan dengan daftar checksum resmi.
+                    Cocokkan kode SHA-256 file unduhan dengan daftar resmi di bawah jika perlu.
                   </p>
                   <div className="mt-2.5">
                     <a
@@ -873,7 +872,7 @@ export default function App() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-8">
               <h2 className="headline-section font-extrabold text-[var(--ink)]">
-                Pertanyaan yang sering muncul sebelum memakai
+                Pertanyaan yang Sering Ditanyakan
               </h2>
             </div>
 

@@ -67,7 +67,7 @@ export const RELEASE_INFO: ReleaseInfo = {
       sha256: '6b06d62807909eacc7c2a1307e7254d7c2c0b96779a736290ba9055094c4a978',
       badge: 'Komputer Kasir Tetap',
       summary:
-        'Pasang sekali di komputer atau laptop Windows kasir. Shortcut otomatis dibuat di Desktop dan Start Menu.',
+        'Pasang sekali di komputer atau laptop Windows kasir. Ikon aplikasi otomatis muncul di layar utama (Desktop) dan Start Menu.',
       details: [
         'Cocok untuk Windows 10 dan Windows 11 (64-bit)',
         'Data toko disimpan terpisah di folder pengguna agar aman saat pembaruan',
@@ -87,9 +87,9 @@ export const RELEASE_INFO: ReleaseInfo = {
       summary:
         'Cukup ekstrak ke satu folder atau flashdisk lalu klik dua kali sakutoko.exe. Tidak perlu proses instalasi.',
       details: [
-        'Seluruh database, foto barang, dan backup tersimpan rapi di subfolder ./data/',
+        'Seluruh data penjualan, foto barang, dan cadangan tersimpan rapi di folder data aplikasi',
         'Mudah dipindah ke komputer lain hanya dengan menyalin satu folder',
-        'Sudah termasuk server WiFi lokal agar HP petugas tetap bisa tersambung',
+        'HP petugas tetap bisa langsung tersambung lewat WiFi toko',
       ],
       ctaLabel: 'Unduh SakuToko_Portable_x64.zip',
     },
@@ -132,14 +132,14 @@ export const TOUR_SLIDES: TourSlide[] = [
     index: '03',
     tabTitle: 'Daftar Barang & Stok',
     shortDesc: 'Kelola ribuan barang, input cepat banyak barang, dan cetak label.',
-    headline: 'Katalog barang rapi lengkap dengan harga modal, harga jual, untung, dan lokasi rak',
+    headline: 'Daftar barang rapi lengkap dengan harga modal, harga jual, untung, dan lokasi rak',
     image: './screenshots/ss-products.webp',
     imageAlt: 'Tampilan Daftar Barang SakuToko menampilkan kode barang, rak, harga modal, harga jual, persentase untung, stok, dan tombol aksi',
     caption: 'Daftar Barang dengan kolom harga modal, harga jual, untung, stok, dan aksi cetak label barcode.',
     highlights: [
       'Tambah barang cukup isi 5 kolom utama, atau pakai Input Cepat Banyak Barang untuk mengisi puluhan barang sekaligus di hari pertama.',
-      'Persentase untung dihitung otomatis saat Anda mengisi harga modal dan harga jual, plus tombol Sesuaikan Stok langsung saat ubah barang.',
-      'Mendukung import massal dari Excel (.xlsx/.csv) dan cetak stiker label barcode sendiri.',
+      'Persentase untung terhitung otomatis saat mengisi harga modal dan harga jual, dilengkapi tombol Sesuaikan Stok saat ubah barang.',
+      'Mendukung impor data dari Excel (.xlsx/.csv) dan cetak stiker label barcode sendiri.',
     ],
   },
   {
@@ -153,7 +153,7 @@ export const TOUR_SLIDES: TourSlide[] = [
     caption: 'Halaman Laporan Laba Rugi dalam tema Dusty Rose (salah satu dari 5 warna tema di Pengaturan).',
     highlights: [
       'Rincian omzet bersih dikurangi harga modal dan biaya operasional harian dari menu Kas & Pengeluaran hingga ketemu laba bersih.',
-      'Cetak langsung ke PDF atau unduh berkas Excel (.xlsx) untuk pembukuan bulanan pemilik toko.',
+      'Cetak langsung ke PDF atau unduh file Excel (.xlsx) untuk pembukuan bulanan toko.',
       'Ganti warna tema kapan saja di menu Pengaturan: Sage Hijau, Dusty Rose, Ocean Slate, Warm Clay, atau Soft Plum.',
     ],
   },
@@ -256,7 +256,7 @@ export const CAPABILITY_GROUPS = [
         detail: 'Barang yang menipis dikelompokkan per suplier dan bisa langsung diunduh menjadi daftar pesanan Excel.',
       },
       {
-        label: 'Import dan export Excel',
+        label: 'Impor dan ekspor Excel',
         detail: 'Pindahkan daftar ribuan barang lama memakai template Excel resmi lengkap dengan pratinjau baris bermasalah.',
       },
       {
@@ -270,19 +270,19 @@ export const CAPABILITY_GROUPS = [
     items: [
       {
         label: 'Cepat di laptop kasir biasa',
-        detail: 'Dibangun native sehingga cepat dibuka, memakai huruf bawaan offline yang tajam, dan tetap ringan di komputer Windows RAM 4 GB.',
+        detail: 'Cepat dibuka, tulisan tetap tajam tanpa internet, dan tetap ringan di laptop Windows RAM 4 GB.',
       },
       {
         label: 'Hak akses dan PIN per petugas',
-        detail: 'Kasir masuk cepat dengan PIN 6 digit. Harga modal, laporan laba, dan diskon besar tetap terlindungi oleh otorisasi Pemilik.',
+        detail: 'Kasir masuk cepat dengan PIN 6 digit. Harga modal, laporan laba, dan diskon besar tetap terlindungi oleh PIN Pemilik.',
       },
       {
         label: 'Backup otomatis harian dan pindah PC',
-        detail: 'Mencadangkan data setiap hari ke arsip .zip terverifikasi, bisa dipulihkan sejak persiapan awal saat pindah ke komputer baru.',
+        detail: 'Mencadangkan data setiap hari ke file .zip, dan bisa langsung dipulihkan saat pindah ke komputer baru.',
       },
       {
         label: 'Tahan mati lampu dan data tetap utuh',
-        detail: 'Database lokal memakai pencatatan aman dan memeriksa keutuhan berkas secara otomatis setiap kali aplikasi dijalankan.',
+        detail: 'Data penjualan langsung tersimpan rapi di komputer dan keutuhannya diperiksa otomatis setiap kali aplikasi dibuka.',
       },
     ],
   },
@@ -299,7 +299,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'power-outage',
     question: 'Bagaimana jika komputer kasir tiba-tiba mati lampu saat ramai?',
     answer:
-      'Transaksi yang sudah selesai langsung tersimpan aman di database lokal. Saat komputer dinyalakan lagi, SakuToko memeriksa kondisi berkas secara otomatis dan juga menyiapkan backup harian .zip di folder data toko.',
+      'Transaksi yang sudah selesai langsung tersimpan di komputer. Saat komputer dinyalakan lagi, SakuToko memeriksa kondisi data secara otomatis dan menyiapkan cadangan harian (.zip) di folder data toko.',
   },
   {
     id: 'mobile-setup',
@@ -311,12 +311,12 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'hardware',
     question: 'Printer struk dan scanner barcode jenis apa yang bisa digunakan?',
     answer:
-      'SakuToko mendukung printer thermal 58mm dan 80mm (ESC/POS maupun cetak standar Windows), printer A4 untuk nota grosir, laci kasir RJ11, scanner barcode USB/Bluetooth, serta kamera HP sebagai scanner nirkabel.',
+      'SakuToko mendukung printer struk thermal 58mm dan 80mm (cetak langsung USB maupun cetak standar Windows), printer A4 untuk nota grosir, laci kasir otomatis, scanner barcode USB atau Bluetooth, serta kamera HP.',
   },
   {
     id: 'license',
     question: 'Apakah SakuToko benar-benar gratis dan tanpa biaya bulanan?',
     answer:
-      'Ya. SakuToko dirilis dengan lisensi open-source MIT. Anda bisa mengunduh, memakai untuk toko sendiri tanpa biaya langganan, dan melihat seluruh kode sumbernya langsung di GitHub.',
+      'Ya. SakuToko gratis dipakai untuk toko Anda tanpa biaya bulanan, dan kode sumbernya terbuka di GitHub (lisensi MIT).',
   },
 ];

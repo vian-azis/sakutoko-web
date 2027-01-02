@@ -51,10 +51,10 @@ export interface FaqItem {
 
 /* Updated automatically with exact measured bytes & SHA-256 once Windows build finishes */
 export const RELEASE_INFO: ReleaseInfo = {
-  version: '1.0.1',
+  version: '1.0.2',
   releaseDate: '2027',
   repoUrl: 'https://github.com/vian-azis/SakuToko',
-  releasesUrl: 'https://github.com/vian-azis/SakuToko/releases/tag/v1.0.1',
+  releasesUrl: 'https://github.com/vian-azis/SakuToko/releases/tag/v1.0.2',
   checksumHref: './downloads/SHA256SUMS.txt',
   assets: [
     {
@@ -62,9 +62,9 @@ export const RELEASE_INFO: ReleaseInfo = {
       name: 'Installer Windows (Direkomendasikan)',
       fileName: 'SakuToko_Setup_x64.exe',
       href: './downloads/SakuToko_Setup_x64.exe',
-      sizeBytes: 6488375,
+      sizeBytes: 6539974,
       sizeLabel: '6,2 MB',
-      sha256: '83c46d94c602d84d1675c12783fd3af23073f6167cc215eeb63593631928bc07',
+      sha256: '8793241f2d9782d07b91f58da551998bcaa70b35acbcbe1f37051276f85173b5',
       badge: 'Komputer Kasir Tetap',
       summary:
         'Pasang sekali di komputer atau laptop Windows kasir. Shortcut otomatis dibuat di Desktop dan Start Menu.',
@@ -80,9 +80,9 @@ export const RELEASE_INFO: ReleaseInfo = {
       name: 'Mode Portable (Tanpa Install)',
       fileName: 'SakuToko_Portable_x64.zip',
       href: './downloads/SakuToko_Portable_x64.zip',
-      sizeBytes: 5943205,
+      sizeBytes: 6013815,
       sizeLabel: '5,7 MB',
-      sha256: '4d138ad5312543663bc78e660485d1682f8cee9dc3a857d32a2b5be6c2bccda3',
+      sha256: '4492fbc911e5c236ff23fe01d200668dafc67c7b4bb04908c024b4a0a9c91600',
       badge: 'Flashdisk / Pindah PC',
       summary:
         'Cukup ekstrak ke satu folder atau flashdisk lalu klik dua kali sakutoko.exe. Tidak perlu proses instalasi.',

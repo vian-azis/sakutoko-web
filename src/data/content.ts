@@ -49,12 +49,12 @@ export interface FaqItem {
   answer: string;
 }
 
-/* Updated with exact measured bytes & SHA-256 from v1.1.0 Windows release */
+/* Updated with exact measured bytes & SHA-256 from v1.1.1 Windows release */
 export const RELEASE_INFO: ReleaseInfo = {
-  version: '1.1.0',
+  version: '1.1.1',
   releaseDate: '2026',
   repoUrl: 'https://github.com/vian-azis/SakuToko',
-  releasesUrl: 'https://github.com/vian-azis/SakuToko/releases/tag/v1.1.0',
+  releasesUrl: 'https://github.com/vian-azis/SakuToko/releases/tag/v1.1.1',
   checksumHref: './downloads/SHA256SUMS.txt',
   assets: [
     {
@@ -62,9 +62,9 @@ export const RELEASE_INFO: ReleaseInfo = {
       name: 'Installer Windows (Direkomendasikan)',
       fileName: 'SakuToko_Setup_x64.exe',
       href: './downloads/SakuToko_Setup_x64.exe',
-      sizeBytes: 7090315,
+      sizeBytes: 7120646,
       sizeLabel: '6,8 MB',
-      sha256: '6b06d62807909eacc7c2a1307e7254d7c2c0b96779a736290ba9055094c4a978',
+      sha256: 'b1bd2543f8cd4a64e3adc124ce00f6fcede57c4e921bc2351940609e8e890791',
       badge: 'Komputer Kasir Tetap',
       summary:
         'Pasang sekali di komputer atau laptop Windows kasir. Ikon aplikasi otomatis muncul di layar utama (Desktop) dan Start Menu.',
@@ -80,9 +80,9 @@ export const RELEASE_INFO: ReleaseInfo = {
       name: 'Mode Portable (Tanpa Install)',
       fileName: 'SakuToko_Portable_x64.zip',
       href: './downloads/SakuToko_Portable_x64.zip',
-      sizeBytes: 6744276,
-      sizeLabel: '6,4 MB',
-      sha256: '2b8a4f0d59b0c7aa0d73a5361d041021415063b5df53bab4a3d71033b659312b',
+      sizeBytes: 6791512,
+      sizeLabel: '6,5 MB',
+      sha256: 'ef619657b5723e41e5f062f99f4cbfff55b91a71ba953a85c6b1782df779b506',
       badge: 'Flashdisk / Pindah PC',
       summary:
         'Cukup ekstrak ke satu folder atau flashdisk lalu klik dua kali sakutoko.exe. Tidak perlu proses instalasi.',

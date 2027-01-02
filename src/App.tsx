@@ -291,7 +291,7 @@ export default function App() {
                   <div className="flex items-center gap-2 min-w-0">
                     <LogoMark size={18} />
                     <span className="text-xs font-semibold text-[var(--ink)] truncate">
-                      SakuToko - Kasir POS (Toko Sumber Makmur)
+                      SakuToko - Kasir (Toko Maju Jaya)
                     </span>
                   </div>
                   <button
@@ -300,7 +300,7 @@ export default function App() {
                       setLightbox({
                         src: './screenshots/ss-pos-desktop.webp',
                         alt: TOUR_SLIDES[0].imageAlt,
-                        title: 'Kasir POS SakuToko',
+                        title: 'Kasir SakuToko',
                         caption: TOUR_SLIDES[0].caption,
                       })
                     }
@@ -314,14 +314,14 @@ export default function App() {
                 <img
                   src="./screenshots/ss-pos-desktop.webp"
                   alt={TOUR_SLIDES[0].imageAlt}
-                  width={1024}
-                  height={640}
+                  width={1280}
+                  height={800}
                   className="block w-full h-auto cursor-zoom-in"
                   onClick={() =>
                     setLightbox({
                       src: './screenshots/ss-pos-desktop.webp',
                       alt: TOUR_SLIDES[0].imageAlt,
-                      title: 'Kasir POS SakuToko',
+                      title: 'Kasir SakuToko',
                       caption: TOUR_SLIDES[0].caption,
                     })
                   }
@@ -341,9 +341,6 @@ export default function App() {
         >
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl mb-8 sm:mb-10">
-              <p className="text-xs font-bold tracking-wider text-[var(--accent)] mb-2 font-mono-code">
-                01 / TAMPILAN ASLI APLIKASI
-              </p>
               <h2 className="headline-section font-extrabold text-[var(--ink)]">
                 Kenali setiap layar sebelum Anda memasangnya
               </h2>
@@ -430,8 +427,8 @@ export default function App() {
                   <img
                     src={activeSlide.image}
                     alt={activeSlide.imageAlt}
-                    width={1024}
-                    height={640}
+                    width={1280}
+                    height={800}
                     loading="lazy"
                     className="block w-full h-auto cursor-zoom-in"
                     onClick={() =>
@@ -474,9 +471,6 @@ export default function App() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
               <div className="lg:col-span-7 space-y-6">
                 <div>
-                  <p className="text-xs font-bold tracking-wider text-[var(--band-muted)] mb-2 font-mono-code">
-                    02 / KASIR HP LEWAT WIFI TOKO
-                  </p>
                   <h2 className="headline-section font-extrabold text-[var(--band-ink)]">
                     Layani pembeli sambil jalan di rak pakai HP, langsung terhubung ke komputer kasir
                   </h2>
@@ -495,8 +489,8 @@ export default function App() {
                     </h3>
                     <ul className="mt-2.5 space-y-2 text-xs sm:text-sm text-[var(--band-muted)]">
                       <li>Server lokal menyala otomatis saat SakuToko dibuka.</li>
-                      <li>Atur izin tiap HP: hanya scan, cek stok, opname, atau kasir penuh.</li>
-                      <li>Terima keranjang kiriman petugas HP secara langsung di layar POS.</li>
+                      <li>Atur izin tiap HP: hanya scanner, cek stok, cek stok fisik, atau kasir HP penuh.</li>
+                      <li>Terima keranjang kiriman petugas HP secara langsung di layar Kasir.</li>
                     </ul>
                   </div>
 
@@ -507,7 +501,7 @@ export default function App() {
                     <ul className="mt-2.5 space-y-2 text-xs sm:text-sm text-[var(--band-muted)]">
                       <li>Tanpa install aplikasi Play Store, cukup buka dari browser HP.</li>
                       <li>Masuk dengan PIN petugas sendiri agar penjualan tercatat per nama.</li>
-                      <li>Bisa kirim keranjang ke meja kasir atau langsung selesaikan bayar dan cetak struk ke printer komputer.</li>
+                      <li>Keranjang mengambang di bawah layar siap dikirim ke kasir atau langsung dibayar dan cetak struk.</li>
                     </ul>
                   </div>
                 </div>
@@ -517,7 +511,7 @@ export default function App() {
                 <div className="w-full max-w-[285px] rounded-[30px] p-2.5 bg-[#0e1714] border border-[var(--band-border)] screenshot-frame">
                   <img
                     src="./screenshots/ss-mobile-pos.webp"
-                    alt="Tampilan SakuToko Kasir HP pada layar ponsel menampilkan petugas Siti Aminah dan keranjang aktif"
+                    alt="Tampilan Kasir HP SakuToko pada layar ponsel menampilkan daftar barang dan keranjang mengambang 3 barang Rp 138.000"
                     width={390}
                     height={844}
                     loading="lazy"
@@ -525,7 +519,7 @@ export default function App() {
                     onClick={() =>
                       setLightbox({
                         src: './screenshots/ss-mobile-pos.webp',
-                        alt: 'Tampilan SakuToko Kasir HP pada layar ponsel menampilkan petugas Siti Aminah dan keranjang aktif',
+                        alt: 'Tampilan Kasir HP SakuToko pada layar ponsel menampilkan daftar barang dan keranjang mengambang 3 barang Rp 138.000',
                         title: 'Tampilan Kasir di HP Petugas',
                         caption: 'Terhubung langsung ke server lokal komputer kasir lewat WiFi toko.',
                         isPortrait: true,
@@ -538,7 +532,7 @@ export default function App() {
                   onClick={() =>
                     setLightbox({
                       src: './screenshots/ss-mobile-pos.webp',
-                      alt: 'Tampilan SakuToko Kasir HP pada layar ponsel menampilkan petugas Siti Aminah dan keranjang aktif',
+                      alt: 'Tampilan Kasir HP SakuToko pada layar ponsel menampilkan daftar barang dan keranjang mengambang 3 barang Rp 138.000',
                       title: 'Tampilan Kasir di HP Petugas',
                       caption: 'Terhubung langsung ke server lokal komputer kasir lewat WiFi toko.',
                       isPortrait: true,
@@ -558,9 +552,6 @@ export default function App() {
         <section id="fitur" className="py-14 sm:py-20 bg-[var(--canvas)]">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl mb-10">
-              <p className="text-xs font-bold tracking-wider text-[var(--accent)] mb-2 font-mono-code">
-                03 / KEMAMPUAN INTI
-              </p>
               <h2 className="headline-section font-extrabold text-[var(--ink)]">
                 Dirancang untuk pekerjaan toko sehari-hari
               </h2>
@@ -598,8 +589,8 @@ export default function App() {
                     5 pilihan warna lembut untuk kenyamanan mata
                   </h3>
                   <p className="text-sm text-[var(--ink-muted)]">
-                    SakuToko terbuka dalam mode terang Sage secara bawaan, dan Anda bisa mengganti
-                    warna tema atau pindah ke mode gelap kapan saja lewat satu klik.
+                    SakuToko terbuka dalam mode terang Sage Hijau secara bawaan, dan Anda bisa
+                    mengganti warna tema atau mode gelap kapan saja di menu Pengaturan.
                   </p>
                   <div className="flex flex-wrap gap-2 pt-1" role="group" aria-label="Pilih contoh warna tema SakuToko">
                     {THEME_SWATCHES.map((swatch) => {
@@ -630,18 +621,21 @@ export default function App() {
 
                 <div className="lg:col-span-6">
                   <div
-                    className="rounded-xl border p-4 sm:p-5 transition-colors"
+                    className="rounded-xl border border-[var(--border-strong)] p-4 sm:p-5 transition-colors shadow-xs"
                     style={{
                       backgroundColor: activeThemePreview.canvas,
-                      borderColor: '#d9e0dc',
                       color: activeThemePreview.ink,
                     }}
                   >
-                    <div className="flex items-center justify-between gap-3 pb-3 border-b border-black/10">
+                    <div
+                      className="flex items-center justify-between gap-3 pb-3 border-b"
+                      style={{ borderColor: `${activeThemePreview.brand}26` }}
+                    >
                       <div className="flex items-center gap-2.5">
                         <span
                           className="w-7 h-7 rounded-lg inline-flex items-center justify-center text-white text-xs font-extrabold"
                           style={{ backgroundColor: activeThemePreview.brand }}
+                          aria-hidden="true"
                         >
                           ST
                         </span>
@@ -665,10 +659,18 @@ export default function App() {
                         Warna utama: {activeThemePreview.brand.toUpperCase()}
                       </span>
                       <span
-                        className="px-3.5 py-1.5 rounded-lg text-xs font-bold text-white"
-                        style={{ backgroundColor: activeThemePreview.brand }}
+                        className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold"
+                        style={{
+                          backgroundColor: activeThemePreview.soft,
+                          color: activeThemePreview.brand,
+                        }}
                       >
-                        Bayar (F8)
+                        <span
+                          className="w-2.5 h-2.5 rounded-full"
+                          style={{ backgroundColor: activeThemePreview.brand }}
+                          aria-hidden="true"
+                        />
+                        <span>Pratinjau Warna Aksen</span>
                       </span>
                     </div>
                   </div>
@@ -685,9 +687,6 @@ export default function App() {
         >
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-2xl mb-8 sm:mb-10">
-              <p className="text-xs font-bold tracking-wider text-[var(--accent)] mb-2 font-mono-code">
-                04 / UNDUH RESMI WINDOWS
-              </p>
               <h2 className="headline-section font-extrabold text-[var(--ink)]">
                 Unduh SakuToko v{RELEASE_INFO.version}
               </h2>
@@ -812,51 +811,58 @@ export default function App() {
                     Verifikasi Keaslian File (Opsional)
                   </h3>
                   <p className="mt-1 text-xs sm:text-sm text-[var(--ink-muted)]">
-                    Cocokkan hash hasil PowerShell dengan berkas{' '}
+                    Anda dapat mencocokkan kode SHA-256 berkas unduhan dengan daftar checksum resmi.
+                  </p>
+                  <div className="mt-2.5">
                     <a
                       href={RELEASE_INFO.checksumHref}
                       download="SHA256SUMS.txt"
-                      className="font-mono-code font-semibold text-[var(--brand)] underline underline-offset-2"
+                      className="inline-flex items-center gap-2 min-h-[44px] px-3.5 rounded-lg border border-[var(--border)] bg-[var(--surface)] text-xs sm:text-sm font-mono-code font-semibold text-[var(--brand)] hover:bg-[var(--surface-muted)] transition-colors"
                     >
-                      SHA256SUMS.txt
+                      <IconDownload className="w-4 h-4 shrink-0" />
+                      <span>Unduh SHA256SUMS.txt</span>
                     </a>
-                    .
-                  </p>
+                  </div>
                   {checksumState.status === 'error' && (
-                    <p className="mt-1 text-xs text-[var(--accent)]">
-                      Checksum otomatis tidak termuat dari jaringan; gunakan tautan SHA256SUMS.txt
-                      atau salin perintah di bawah.
+                    <p className="mt-1.5 text-xs text-[var(--accent)]">
+                      Checksum otomatis tidak termuat dari jaringan; gunakan tautan SHA256SUMS.txt di atas.
                     </p>
                   )}
                 </div>
 
-                <div className="flex items-center justify-between gap-2 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2">
-                  <code className="text-xs font-mono-code text-[var(--ink)] overflow-x-auto whitespace-nowrap">
-                    Get-FileHash .\SakuToko_Setup_x64.exe -Algorithm SHA256
-                  </code>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      copyText(
-                        'ps-cmd',
-                        'Get-FileHash .\\SakuToko_Setup_x64.exe -Algorithm SHA256'
-                      )
-                    }
-                    className="inline-flex items-center gap-1 min-h-[44px] px-3 rounded-md border border-[var(--border)] bg-[var(--surface-muted)] text-xs font-semibold text-[var(--ink)] hover:bg-[var(--surface-hover)] cursor-pointer shrink-0"
-                  >
-                    {copiedId === 'ps-cmd' ? (
-                      <>
-                        <IconCheck className="w-3.5 h-3.5 text-[var(--brand)]" />
-                        <span>Tersalin</span>
-                      </>
-                    ) : (
-                      <>
-                        <IconCopy className="w-3.5 h-3.5" />
-                        <span>Salin</span>
-                      </>
-                    )}
-                  </button>
-                </div>
+                <details className="rounded-lg border border-[var(--border)] bg-[var(--surface)]">
+                  <summary className="flex items-center justify-between gap-2 min-h-[44px] px-3.5 py-2 text-xs sm:text-sm font-semibold text-[var(--ink)] cursor-pointer select-none list-none hover:bg-[var(--surface-muted)] rounded-lg">
+                    <span>Cara cek lewat PowerShell (lanjutan)</span>
+                    <IconChevron className="w-4 h-4 text-[var(--ink-muted)] shrink-0" />
+                  </summary>
+                  <div className="px-3 pb-3 pt-1 flex items-center justify-between gap-2 border-t border-[var(--border)]">
+                    <code className="text-xs font-mono-code text-[var(--ink)] overflow-x-auto whitespace-nowrap">
+                      Get-FileHash .\SakuToko_Setup_x64.exe -Algorithm SHA256
+                    </code>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        copyText(
+                          'ps-cmd',
+                          'Get-FileHash .\\SakuToko_Setup_x64.exe -Algorithm SHA256'
+                        )
+                      }
+                      className="inline-flex items-center gap-1 min-h-[44px] px-3 rounded-md border border-[var(--border)] bg-[var(--surface-muted)] text-xs font-semibold text-[var(--ink)] hover:bg-[var(--surface-hover)] cursor-pointer shrink-0"
+                    >
+                      {copiedId === 'ps-cmd' ? (
+                        <>
+                          <IconCheck className="w-3.5 h-3.5 text-[var(--brand)]" />
+                          <span>Tersalin</span>
+                        </>
+                      ) : (
+                        <>
+                          <IconCopy className="w-3.5 h-3.5" />
+                          <span>Salin</span>
+                        </>
+                      )}
+                    </button>
+                  </div>
+                </details>
               </div>
             </div>
           </div>
@@ -866,9 +872,6 @@ export default function App() {
         <section id="panduan" className="border-t border-[var(--border)] bg-[var(--canvas)] py-14 sm:py-20">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-8">
-              <p className="text-xs font-bold tracking-wider text-[var(--accent)] mb-2 font-mono-code">
-                05 / TANYA JAWAB PRAKTIS
-              </p>
               <h2 className="headline-section font-extrabold text-[var(--ink)]">
                 Pertanyaan yang sering muncul sebelum memakai
               </h2>

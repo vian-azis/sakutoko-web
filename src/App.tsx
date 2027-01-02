@@ -316,6 +316,8 @@ export default function App() {
                   alt={TOUR_SLIDES[0].imageAlt}
                   width={1280}
                   height={800}
+                  fetchPriority="high"
+                  decoding="async"
                   className="block w-full h-auto cursor-zoom-in"
                   onClick={() =>
                     setLightbox({
@@ -430,6 +432,7 @@ export default function App() {
                     width={1280}
                     height={800}
                     loading="lazy"
+                    decoding="async"
                     className="block w-full h-auto cursor-zoom-in"
                     onClick={() =>
                       setLightbox({
@@ -515,6 +518,7 @@ export default function App() {
                     width={390}
                     height={844}
                     loading="lazy"
+                    decoding="async"
                     className="block w-full h-auto rounded-[22px] cursor-zoom-in"
                     onClick={() =>
                       setLightbox({

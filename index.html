@@ -17,40 +17,221 @@
         if (meta) meta.setAttribute('content', isDark ? 'dark' : 'light');
       })();
     </script>
-    <meta name="theme-color" content="#2b6b53" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>SakuToko - Aplikasi Kasir Desktop &amp; HP WiFi Offline Gratis</title>
     <meta
       name="description"
-      content="SakuToko: Aplikasi kasir desktop Windows dan kasir HP lewat WiFi toko tanpa internet. Gratis, offline, dan siap langsung dipakai pemilik toko."
+      content="Aplikasi kasir desktop Windows dan kasir HP lewat WiFi toko tanpa internet. Catat penjualan, stok barang, QRIS, kasbon, dan laba rugi. Gratis dan siap pakai."
     />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="author" content="Vian Azis" />
+    <meta name="application-name" content="SakuToko" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#2b6b53" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1411" />
     <link rel="canonical" href="https://sakutoko.mxteam.dev/" />
+    <link rel="alternate" hreflang="id" href="https://sakutoko.mxteam.dev/" />
+    <link rel="alternate" hreflang="x-default" href="https://sakutoko.mxteam.dev/" />
+
+    <!-- Open Graph / WhatsApp / Facebook / LinkedIn -->
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
     <meta property="og:url" content="https://sakutoko.mxteam.dev/" />
     <meta property="og:site_name" content="SakuToko" />
-    <meta property="og:title" content="SakuToko - Aplikasi Kasir Desktop &amp; HP WiFi Offline untuk Toko" />
+    <meta property="og:title" content="SakuToko - Aplikasi Kasir Desktop &amp; HP WiFi Offline Gratis" />
     <meta
       property="og:description"
-      content="Aplikasi kasir desktop Windows dan kasir HP lewat WiFi lokal tanpa internet. Ringan, gratis, dan langsung siap dipakai pemilik toko."
+      content="Aplikasi kasir desktop Windows dan kasir HP lewat WiFi toko tanpa internet. Catat penjualan, stok barang, QRIS, kasbon, dan laba rugi. Gratis selamanya."
     />
-    <meta property="og:image" content="https://sakutoko.mxteam.dev/screenshots/ss-pos-desktop.webp" />
-    <meta property="og:image:type" content="image/webp" />
+    <meta property="og:image" content="https://sakutoko.mxteam.dev/og-image.jpg" />
+    <meta property="og:image:secure_url" content="https://sakutoko.mxteam.dev/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="SakuToko v1.1.1: Tampilan aplikasi kasir desktop Windows dan kasir HP lewat WiFi toko tanpa internet"
+    />
+
+    <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="SakuToko - Aplikasi Kasir Desktop &amp; HP WiFi Offline untuk Toko" />
+    <meta name="twitter:url" content="https://sakutoko.mxteam.dev/" />
+    <meta name="twitter:title" content="SakuToko - Aplikasi Kasir Desktop &amp; HP WiFi Offline Gratis" />
     <meta
       name="twitter:description"
-      content="Aplikasi kasir desktop Windows dan kasir HP lewat WiFi lokal tanpa internet. Ringan, gratis, dan langsung siap dipakai pemilik toko."
+      content="Aplikasi kasir desktop Windows dan kasir HP lewat WiFi toko tanpa internet. Catat penjualan, stok, QRIS, kasbon, dan laba rugi. Gratis selamanya."
     />
-    <meta name="twitter:image" content="https://sakutoko.mxteam.dev/screenshots/ss-pos-desktop.webp" />
-    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="twitter:image" content="https://sakutoko.mxteam.dev/og-image.jpg" />
+    <meta
+      name="twitter:image:alt"
+      content="SakuToko v1.1.1: Tampilan aplikasi kasir desktop Windows dan kasir HP lewat WiFi toko tanpa internet"
+    />
+
+    <!-- Cross-Platform Favicons & PWA Manifest -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Performance Preconnect & LCP Image Preload -->
+    <link rel="preload" as="image" href="/screenshots/ss-pos-desktop.webp" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <title>SakuToko - Aplikasi Kasir Desktop &amp; HP WiFi Offline untuk Toko</title>
+
+    <!-- Structured Data (JSON-LD Schema.org) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://sakutoko.mxteam.dev/#website",
+            "url": "https://sakutoko.mxteam.dev/",
+            "name": "SakuToko",
+            "description": "Situs resmi dan unduhan langsung aplikasi kasir desktop Windows serta kasir HP lewat WiFi lokal SakuToko.",
+            "inLanguage": "id-ID"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://sakutoko.mxteam.dev/#webpage",
+            "url": "https://sakutoko.mxteam.dev/",
+            "name": "SakuToko - Aplikasi Kasir Desktop & HP WiFi Offline Gratis",
+            "description": "Aplikasi kasir desktop Windows dan kasir HP lewat WiFi toko tanpa internet. Catat penjualan, stok barang, QRIS, kasbon, dan laba rugi. Gratis dan siap pakai.",
+            "isPartOf": { "@id": "https://sakutoko.mxteam.dev/#website" },
+            "about": { "@id": "https://sakutoko.mxteam.dev/#app" },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://sakutoko.mxteam.dev/og-image.jpg",
+              "width": 1200,
+              "height": 630
+            },
+            "dateModified": "2027-01-02",
+            "inLanguage": "id-ID"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://sakutoko.mxteam.dev/#app",
+            "name": "SakuToko",
+            "alternateName": "SakuToko POS",
+            "url": "https://sakutoko.mxteam.dev/",
+            "description": "Aplikasi kasir desktop Windows dan kasir HP lewat WiFi lokal tanpa internet untuk toko retail dan UMKM di Indonesia.",
+            "applicationCategory": "BusinessApplication",
+            "applicationSubCategory": "Point of Sale (POS)",
+            "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+            "softwareVersion": "1.1.1",
+            "fileSize": "6.8MB",
+            "isAccessibleForFree": true,
+            "inLanguage": "id-ID",
+            "license": "https://github.com/vian-azis/SakuToko/blob/main/LICENSE",
+            "downloadUrl": "https://sakutoko.mxteam.dev/downloads/SakuToko_Setup_x64.exe",
+            "installUrl": "https://sakutoko.mxteam.dev/#unduh",
+            "releaseNotes": "https://github.com/vian-azis/SakuToko/releases/tag/v1.1.1",
+            "image": "https://sakutoko.mxteam.dev/og-image.jpg",
+            "screenshot": [
+              "https://sakutoko.mxteam.dev/screenshots/ss-pos-desktop.webp",
+              "https://sakutoko.mxteam.dev/screenshots/ss-dashboard.webp",
+              "https://sakutoko.mxteam.dev/screenshots/ss-products.webp",
+              "https://sakutoko.mxteam.dev/screenshots/ss-reports-rose.webp",
+              "https://sakutoko.mxteam.dev/screenshots/ss-wifi-qr.webp",
+              "https://sakutoko.mxteam.dev/screenshots/ss-mobile-pos.webp"
+            ],
+            "featureList": [
+              "Transaksi kasir offline tanpa internet",
+              "Kasir HP lewat WiFi lokal tanpa install aplikasi Play Store",
+              "Multi-satuan dan harga grosir otomatis",
+              "Pembayaran Tunai, QRIS toko, pilihan rekening Transfer, bayar campuran, dan kasbon",
+              "Layar pembeli untuk monitor kedua atau tablet lewat WiFi",
+              "Cetak struk thermal 58mm/80mm, nota A4, dan stiker barcode",
+              "Impor dan ekspor Excel (.xlsx/.csv) serta laporan laba rugi bersih",
+              "Backup otomatis harian (.zip) dan pemulihan saat pindah komputer"
+            ],
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "IDR",
+              "availability": "https://schema.org/InStock"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Vian Azis",
+              "url": "https://github.com/vian-azis"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://sakutoko.mxteam.dev/#faq",
+            "isPartOf": { "@id": "https://sakutoko.mxteam.dev/#webpage" },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Apakah SakuToko butuh internet agar bisa dipakai berjualan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tidak. Seluruh transaksi kasir, manajemen stok, laporan, cetak struk, hingga sambungan HP petugas lewat WiFi toko berjalan sepenuhnya di jaringan lokal tanpa kuota internet."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Bagaimana jika komputer kasir tiba-tiba mati lampu saat ramai?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Transaksi yang sudah selesai langsung tersimpan di komputer. Saat komputer dinyalakan lagi, SakuToko memeriksa kondisi data secara otomatis dan menyiapkan cadangan harian (.zip) di folder data toko."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Apakah petugas perlu mengunduh aplikasi di Play Store untuk pakai HP?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Tidak perlu. Pastikan HP dan komputer kasir terhubung ke WiFi toko yang sama, lalu buka menu Kasir HP (WiFi) di komputer dan pindai QR Code memakai kamera HP. Tampilan Kasir HP langsung terbuka di browser HP."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Printer struk dan scanner barcode jenis apa yang bisa digunakan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "SakuToko mendukung printer struk thermal 58mm dan 80mm (cetak langsung USB maupun cetak standar Windows), printer A4 untuk nota grosir, laci kasir otomatis, scanner barcode USB atau Bluetooth, serta kamera HP."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Apakah SakuToko benar-benar gratis dan tanpa biaya bulanan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ya. SakuToko gratis dipakai untuk toko Anda tanpa biaya bulanan, dan kode sumbernya terbuka di GitHub (lisensi MIT)."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main style="max-width: 780px; margin: 40px auto; padding: 0 20px; font-family: system-ui, sans-serif; color: #14221c;">
+        <h1>SakuToko - Aplikasi Kasir Desktop &amp; HP WiFi Offline Gratis</h1>
+        <p>
+          SakuToko mencatat penjualan, stok barang, kasbon pelanggan, QRIS toko, dan laporan laba
+          rugi langsung di komputer Windows Anda tanpa internet. Petugas toko juga cukup pindai QR
+          dari HP lewat WiFi lokal untuk melayani pembeli di dekat rak.
+        </p>
+        <h2>Unduh SakuToko v1.1.1 (Windows 10 / 11 64-bit)</h2>
+        <ul>
+          <li><a href="/downloads/SakuToko_Setup_x64.exe">Unduh Installer Windows (SakuToko_Setup_x64.exe, 6,8 MB)</a></li>
+          <li><a href="/downloads/SakuToko_Portable_x64.zip">Unduh Mode Portable (SakuToko_Portable_x64.zip, 6,5 MB)</a></li>
+          <li><a href="/downloads/SHA256SUMS.txt">Daftar Checksum SHA-256 Resmi</a></li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

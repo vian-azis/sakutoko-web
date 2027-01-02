@@ -38,13 +38,25 @@ jobs:
       - name: Type-check and build
         run: pnpm build
 
-      - name: Verify downloads exist in build output
+      - name: Verify downloads and SEO assets exist in build output
         run: |
           test -f dist/index.html
+          test -f dist/404.html
+          test -f dist/robots.txt
+          test -f dist/sitemap.xml
+          test -f dist/site.webmanifest
+          test -f dist/llms.txt
+          test -f dist/og-image.jpg
+          test -f dist/favicon.svg
+          test -f dist/favicon.ico
+          test -f dist/favicon-48x48.png
+          test -f dist/apple-touch-icon.png
+          test -f dist/icon-192.png
+          test -f dist/icon-512.png
           test -f dist/downloads/SakuToko_Setup_x64.exe
           test -f dist/downloads/SakuToko_Portable_x64.zip
           test -f dist/downloads/SHA256SUMS.txt
-          ls -lh dist/downloads/
+          ls -lh dist/downloads/ dist/og-image.jpg
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

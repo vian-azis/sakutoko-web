@@ -1,0 +1,25 @@
+# SakuToko
+
+> Aplikasi kasir (POS) desktop Windows dan kasir HP lewat WiFi toko yang berjalan 100% offline, gratis selamanya (lisensi MIT), dan dirancang untuk pemilik toko retail serta UMKM di Indonesia.
+
+- Situs resmi: https://sakutoko.mxteam.dev/
+- Repositori GitHub: https://github.com/vian-azis/SakuToko
+- Rilis terbaru: v1.1.1 (https://github.com/vian-azis/SakuToko/releases/tag/v1.1.1)
+- Sistem operasi: Windows 10 dan Windows 11 (64-bit)
+- Biaya: Gratis tanpa biaya bulanan (lisensi MIT)
+
+## Tautan Unduhan Langsung (v1.1.1)
+- Installer Windows (.exe, 6,8 MB): https://sakutoko.mxteam.dev/downloads/SakuToko_Setup_x64.exe
+  - SHA-256: `b1bd2543f8cd4a64e3adc124ce00f6fcede57c4e921bc2351940609e8e890791`
+- Mode Portable tanpa install (.zip, 6,5 MB): https://sakutoko.mxteam.dev/downloads/SakuToko_Portable_x64.zip
+  - SHA-256: `ef619657b5723e41e5f062f99f4cbfff55b91a71ba953a85c6b1782df779b506`
+- Daftar checksum resmi: https://sakutoko.mxteam.dev/downloads/SHA256SUMS.txt
+
+## Fitur Utama
+- Kasir harian offline: cari barang lewat nama, kode barang, atau barcode; multi-satuan (Pcs, Pouch, Kg, Liter, Lusin, Dus); harga grosir otomatis; tahan nota sementara (F4).
+- Pembayaran lengkap: Tunai, QRIS toko langsung tampil di layar, pilihan rekening Transfer toko, bayar campuran, kasbon pelanggan lengkap dengan kwitansi WhatsApp.
+- Kasir HP lewat WiFi lokal: petugas cukup pindai kode QR dari kamera HP tanpa install aplikasi Play Store; mendukung peran Kasir HP Penuh, Hanya Scanner, Scanner & Cek Stok, dan Cek Stok Fisik.
+- Layar Pembeli: tampilkan rincian keranjang, total tagihan, QRIS toko, dan nomor rekening di monitor kedua atau tablet lewat WiFi lokal.
+- Stok dan pembukuan: kartu stok, cek stok fisik, saran belanja per suplier, impor/ekspor Excel (.xlsx/.csv), cetak stiker barcode, menu Kas & Pengeluaran, serta laporan laba rugi bersih.
+- Perangkat kasir: mendukung printer struk thermal 58mm/80mm (cetak langsung USB maupun cetak standar Windows), nota grosir A4, laci kasir otomatis, dan scanner barcode USB/Bluetooth.
+- Keamanan dan cadangan: login cepat PIN 6 digit per petugas, backup harian otomatis (.zip) yang bisa dipulihkan saat pindah komputer baru, dan 5 pilihan warna tema lembut (Sage Hijau, Dusty Rose, Ocean Slate, Warm Clay, Soft Plum) plus mode terang/gelap.

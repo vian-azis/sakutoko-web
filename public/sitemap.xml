@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://sakutoko.mxteam.dev/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sakutoko.mxteam.dev/og-image.jpg</image:loc>
+      <image:title>SakuToko - Aplikasi Kasir Desktop Windows dan HP WiFi Offline</image:title>
+      <image:caption>Tampilan SakuToko v1.1.1 di komputer kasir Windows dan HP petugas lewat WiFi toko tanpa internet.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sakutoko.mxteam.dev/screenshots/ss-pos-desktop.webp</image:loc>
+      <image:title>Layar Kasir Desktop SakuToko</image:title>
+      <image:caption>Tampilan layar Kasir SakuToko dengan daftar barang, multi-satuan, QRIS toko, rekening transfer, dan keranjang aktif.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sakutoko.mxteam.dev/screenshots/ss-dashboard.webp</image:loc>
+      <image:title>Beranda Ringkasan Omzet dan Laba Bersih SakuToko</image:title>
+      <image:caption>Beranda SakuToko menampilkan omzet harian, laba bersih, grafik penjualan per jam, dan kotak Perlu Diurus.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sakutoko.mxteam.dev/screenshots/ss-products.webp</image:loc>
+      <image:title>Daftar Barang, Stok, dan Barcode SakuToko</image:title>
+      <image:caption>Pengelolaan daftar barang SakuToko dengan harga modal, harga jual, untung otomatis, lokasi rak, dan cetak stiker barcode.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sakutoko.mxteam.dev/screenshots/ss-reports-rose.webp</image:loc>
+      <image:title>Laporan Laba Rugi dan 5 Pilihan Warna Tema SakuToko</image:title>
+      <image:caption>Halaman Laporan Laba Rugi SakuToko dengan ekspor Excel dan 5 pilihan warna tema lembut.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sakutoko.mxteam.dev/screenshots/ss-wifi-qr.webp</image:loc>
+      <image:title>Sambung HP Petugas Lewat QR WiFi Lokal SakuToko</image:title>
+      <image:caption>Halaman Kasir HP (WiFi) SakuToko menampilkan kode QR sambung sekali pakai dan daftar perangkat terhubung.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sakutoko.mxteam.dev/screenshots/ss-mobile-pos.webp</image:loc>
+      <image:title>Tampilan Kasir HP SakuToko Lewat WiFi Toko</image:title>
+      <image:caption>Tampilan Kasir HP SakuToko di browser ponsel untuk membantu melayani pembeli langsung di dekat rak barang.</image:caption>
+    </image:image>
+  </url>
+</urlset>
